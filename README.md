@@ -7,7 +7,7 @@ and increments a visitor counter displayed in the Serial Monitor.
 
 ## Project Details
 
-  Field                  Details
+  Field ->                  Details
   ---------------------- --------------------------------------------
   Project title -> Simulated Digital Doorbell System,
   Project type -> Individual Mini Project,
