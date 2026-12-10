@@ -13,7 +13,7 @@ and increments a visitor counter displayed in the Serial Monitor.
   2. Project type -> Individual Mini Project
   3. Submitted by -> Aditya Srivastava
   4. Internship programme -> Robotics Internship Mini Project
-  5. Organization -> E Cell IIT Hyderabad × Bleep Education LLP
+  5. Organization -> Bleep Education LLP (E Cell IIT Hyderabad x NASSCOM) 
   6. Batch -> October 2026
   7. ID -> 12035136
   8. Platform -> Wokwi -- Arduino Uno
@@ -227,7 +227,7 @@ Possible extensions to the prototype include:
 
 **Aditya Srivastava**\
 Robotics Internship Mini Project --- October 2026\
-E Cell IIT Hyderabad × Bleep Education LLP\
+Bleep Education LLP (E Cell IIT Hyderabad × NASSCOM)\
 ID: 12035136
 
 ------------------------------------------------------------------------
