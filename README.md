@@ -11,12 +11,12 @@ and increments a visitor counter displayed in the Serial Monitor.
   ---------------------- --------------------------------------------
   1. Project title -> Simulated Digital Doorbell System
   2. Project type -> Individual Mini Project
-  3. Submitted by -> Aditya Srivastava,
-  4. Internship programme -> Robotics Internship Mini Project,
-  5. Organization -> E Cell IIT Hyderabad × Bleep Education LLP,
-  6. Batch -> October 2026,
-  7. ID -> 12035136,
-  8. Platform -> Wokwi -- Arduino Uno,
+  3. Submitted by -> Aditya Srivastava
+  4. Internship programme -> Robotics Internship Mini Project
+  5. Organization -> E Cell IIT Hyderabad × Bleep Education LLP
+  6. Batch -> October 2026
+  7. ID -> 12035136
+  8. Platform -> Wokwi -- Arduino Uno
   9. Programming language ->  Arduino C++
 
 ## Live Simulation
@@ -42,14 +42,14 @@ The project demonstrates:
 
 ## Components
 
-  Component             Quantity Purpose
+  Component ->             Quantity Purpose
   ---------------- ------------- --------------------------------
-  Arduino Uno -> 1 -> Main microcontroller
-  Push button -> 1 -> Doorbell input
-  Piezo buzzer -> 1 -> Audible doorbell signal
-  LED -> 1 -> Visual activation indicator
-  220 Ω resistor -> 1 -> Limits current through the LED
-  Jumper wires -> As required Circuit connections
+  1. Arduino Uno -> 1 -> Main microcontroller
+  2. Push button -> 1 -> Doorbell input
+  3. Piezo buzzer -> 1 -> Audible doorbell signal
+  4. LED -> 1 -> Visual activation indicator
+  5. 220 Ω resistor -> 1 -> Limits current through the LED
+  6. Jumper wires -> As required Circuit connections
 
 ## Circuit Connections
 
