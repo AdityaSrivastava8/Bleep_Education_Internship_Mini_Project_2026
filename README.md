@@ -10,13 +10,13 @@ and increments a visitor counter displayed in the Serial Monitor.
   Field                  Details
   ---------------------- --------------------------------------------
   Project title -> Simulated Digital Doorbell System,
-  Project type -> Individual Mini Project
-  Submitted by -> Aditya Srivastava
-  Internship programme -> Robotics Internship Mini Project
-  Organization -> E Cell IIT Hyderabad × Bleep Education LLP
-  Batch -> October 2026
-  ID -> 12035136
-  Platform -> Wokwi -- Arduino Uno
+  Project type -> Individual Mini Project,
+  Submitted by -> Aditya Srivastava,
+  Internship programme -> Robotics Internship Mini Project,
+  Organization -> E Cell IIT Hyderabad × Bleep Education LLP,
+  Batch -> October 2026,
+  ID -> 12035136,
+  Platform -> Wokwi -- Arduino Uno,
   Programming language ->  Arduino C++
 
 ## Live Simulation
